@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (435 estudios)
+# Estudios de vivienda: Chile — Aptología (436 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -287,6 +287,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Serena (Chile) vs Nova Lima (Brasil): Nova Lima (Brasil) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-nova-lima-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-nova-lima-br>
 - [Venta en La Serena (Chile) vs Novo Hamburgo (Brasil): La Serena (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-novo-hamburgo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-novo-hamburgo-br>
 - [Venta en La Serena (Chile) vs Oviedo (España): Oviedo (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-oviedo-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-oviedo-es>
+- [Venta en La Serena (Chile) vs Palma de Mallorca (España): Palma de Mallorca (España) es 3,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-palma-de-mallorca-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-palma-de-mallorca-es>
 - [Venta en La Serena (Chile) vs Papudo (Chile): Papudo (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-vs-papudo) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-vs-papudo>
 - [Venta en La Serena (Chile) vs Paris (Francia): Paris (Francia) es 4,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-paris-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-paris-fr>
 - [Venta en La Serena (Chile) vs Paços de Ferreira (Portugal): Paços de Ferreira (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-pacos-de-ferreira-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-pacos-de-ferreira-pt>
