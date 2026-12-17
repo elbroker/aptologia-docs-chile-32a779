@@ -1,0 +1,15 @@
+# Venta en Abrantes (Portugal) vs Mar de Ajo (Argentina): Abrantes (Portugal) es 4,4 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Abrantes (Portugal) (US$ 216.496, n = 355) y Mar de Ajo (Argentina) (US$ 49.000, n = 598) en diciembre de 2026. Abrantes (Portugal) es 4,4 veces más cara que Mar de Ajo (Argentina) en dólares. Por m²: US$ 2.048 frente a US$ 926. Datos en CSV y JSON (CC BY 4.0).
+
+## Resumen del estudio
+
+- Mar de Ajo (Argentina): mediana US$ 49.000 (US$ 49.000).
+- Por m²: US$ 2.048 en Abrantes (Portugal) y US$ 926 en Mar de Ajo (Argentina).
+- Abrantes (Portugal): mediana 200.000 € (US$ 216.496).
+
+**Muestra:** 953 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-abrantes-pt-vs-mar-de-ajo-ar](https://www.aptologia.com/estudios/comparar-venta-abrantes-pt-vs-mar-de-ajo-ar)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
