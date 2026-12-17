@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (436 estudios)
+# Estudios de vivienda: Chile — Aptología (437 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -304,6 +304,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Serena (Chile) vs Tandil (Argentina): La Serena (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-tandil-ar>
 - [Venta en La Serena (Chile) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-torres-vedras-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-torres-vedras-pt>
 - [Venta en La Serena (Chile) vs Tours (Francia): Tours (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-tours-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-tours-fr>
+- [Venta en La Serena (Chile) vs Valladolid (España): Valladolid (España) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-valladolid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-valladolid-es>
 - [Venta en La Serena (Chile) vs Vannes (Francia): Vannes (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-vannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-vannes-fr>
 - [Venta en La Serena (Chile) vs Versailles (Francia): Versailles (Francia) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-versailles-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-versailles-fr>
 - [Venta en La Serena (Chile) vs Vicente López (Argentina): Vicente López (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-vicente-lopez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-vicente-lopez-ar>
