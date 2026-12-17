@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1469 estudios)
+# Estudios de vivienda: Chile — Aptología (1470 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -106,6 +106,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Antofagasta (Chile) vs Puerto Montt (Chile): Antofagasta (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-vs-puerto-montt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-vs-puerto-montt>
 - [Venta en Antofagasta (Chile) vs Rancagua (Chile): Antofagasta (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-vs-rancagua.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-vs-rancagua>
 - [Venta en Antofagasta (Chile) vs Saint-Maur-des-Fossés (Francia): Saint-Maur-des-Fossés (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-saint-maur-des-fosses-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-saint-maur-des-fosses-fr>
+- [Venta en Antofagasta (Chile) vs Saint-Étienne (Francia): Antofagasta (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-saint-etienne-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-saint-etienne-fr>
 - [Venta en Antofagasta (Chile) vs Salvaterra de Magos (Portugal): Salvaterra de Magos (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-salvaterra-de-magos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-salvaterra-de-magos-pt>
 - [Venta en Antofagasta (Chile) vs Santa Maria da Feira (Portugal): Santa Maria da Feira (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-santa-maria-da-feira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-santa-maria-da-feira-pt>
 - [Venta en Antofagasta (Chile) vs Strasbourg (Francia): Strasbourg (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-strasbourg-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-strasbourg-fr>
