@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (905 estudios)
+# Estudios de vivienda: Chile — Aptología (906 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -399,6 +399,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Coquimbo (Chile) vs Pinamar (Argentina): Pinamar (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-pinamar-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-pinamar-ar>
 - [Venta en Coquimbo (Chile) vs Ponta Delgada (Portugal): Ponta Delgada (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-ponta-delgada-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-ponta-delgada-pt>
 - [Venta en Coquimbo (Chile) vs Quilpué (Chile): Coquimbo (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-vs-quilpue) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-vs-quilpue>
+- [Venta en Coquimbo (Chile) vs Reims (Francia): Reims (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-reims-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-reims-fr>
 - [Venta en Coquimbo (Chile) vs Saint-Denis (Francia): Saint-Denis (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-saint-denis-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-saint-denis-fr>
 - [Venta en Coquimbo (Chile) vs Saint-Jean-de-Monts (Francia): Saint-Jean-de-Monts (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-saint-jean-de-monts-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-saint-jean-de-monts-fr>
 - [Venta en Coquimbo (Chile) vs Samambaia (Brasil): Coquimbo (Chile) es 2,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-32a779.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-samambaia-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-samambaia-br>
